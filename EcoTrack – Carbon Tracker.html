@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EcoTrack – Carbon Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>EcoTrack – Carbon Footprint Calculator</h1>
+
+    <div class="container">
+        <label>Activity Type</label>
+        <select id="type">
+            <option value="transport">Transport</option>
+            <option value="energy">Home Energy</option>
+            <option value="consumption">Consumption</option>
+        </select>
+
+        <label>Amount</label>
+        <input type="number" id="amount" placeholder="Enter value">
+
+        <label>Unit</label>
+        <select id="unit">
+            <option value="km">km</option>
+            <option value="kwh">kWh</option>
+            <option value="kg">kg</option>
+        </select>
+
+        <button onclick="calculate()">Calculate Carbon Footprint</button>
+
+        <div id="result" class="result-box" style="display:none;"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
